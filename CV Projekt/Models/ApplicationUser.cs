@@ -13,5 +13,9 @@ namespace CV_Projekt.Models
 
         //länk till projekt
         public ICollection<Project> Projects { get; set; } = new List<Project>();
+
+        //meddelanden
+        public ICollection<Message> SentMessages { get; set; } = new List<Message>();
+        public ICollection<Message> ReceivedMessages { get; set; } = new List<Message>();
     }
 }
