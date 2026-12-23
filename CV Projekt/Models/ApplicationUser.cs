@@ -1,4 +1,5 @@
 ﻿using Microsoft.AspNetCore.Identity;
+using System.ComponentModel.DataAnnotations.Schema;
 
 namespace CV_Projekt.Models
 {
@@ -16,6 +17,7 @@ namespace CV_Projekt.Models
 
         //meddelanden
         public ICollection<Message> SentMessages { get; set; } = new List<Message>();
+
         public ICollection<Message> ReceivedMessages { get; set; } = new List<Message>();
     }
 }

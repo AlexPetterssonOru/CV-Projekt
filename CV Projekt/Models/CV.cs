@@ -5,7 +5,7 @@ namespace CV_Projekt.Models
 {
     public class CV
     {
-        public string CVId { get; set; }
+        public int CVId { get; set; }
         public string Title { get; set; } = "";
         public string MainText { get; set; } = "";
         public string? Skills { get; set; } = "";
